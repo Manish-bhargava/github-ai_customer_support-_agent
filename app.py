@@ -8,7 +8,14 @@ from typing import Any
 import requests
 import streamlit as st
 
-API_BASE_URL = os.getenv("API_BASE_URL", "http://localhost:8000")
+def _api_base_url() -> str:
+    raw = os.getenv("API_BASE_URL", "http://localhost:8000")
+    if raw.startswith(("http://", "https://")):
+        return raw
+    return f"http://{raw}"
+
+
+API_BASE_URL = _api_base_url()
 
 
 st.set_page_config(page_title="Support Copilot", layout="wide")

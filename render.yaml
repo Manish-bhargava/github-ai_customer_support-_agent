@@ -27,4 +27,4 @@ services:
         fromService:
           type: web
           name: customer-support-api
-          property: url
+          property: hostport
