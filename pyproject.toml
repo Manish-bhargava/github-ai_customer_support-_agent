@@ -1,0 +1,25 @@
+[project]
+name = "customer-support-agent"
+version = "0.1.0"
+description = "AI copilot for support agents with FastAPI, LangChain, Mem0, and ChromaDB"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic-settings",
+  "python-dotenv",
+  "langchain",
+  "langchain-core",
+  "langchain-groq",
+  "langchain-text-splitters",
+  "mem0ai",
+  "chromadb",
+  "streamlit",
+  "requests",
+  "email-validator",
+  "google-genai",
+]
+
+[tool.uv]
+package = false
